@@ -1,0 +1,48 @@
+body {
+  background-color: #faf7f2;
+  font-family: 'Georgia', 'Segoe UI', sans-serif;
+}
+
+.navbar-brand {
+  font-weight: 700;
+  letter-spacing: 0.5px;
+}
+
+.book-card {
+  transition: transform 0.15s ease, box-shadow 0.15s ease;
+  height: 100%;
+}
+
+.book-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 10px 20px rgba(0, 0, 0, 0.08);
+}
+
+.book-cover {
+  height: 260px;
+  object-fit: cover;
+  background-color: #eee;
+}
+
+.price-tag {
+  font-weight: 700;
+  color: #4a2f1f;
+}
+
+.brand-btn {
+  background-color: #4a2f1f;
+  border-color: #4a2f1f;
+}
+.brand-btn:hover {
+  background-color: #38230f;
+  border-color: #38230f;
+}
+
+.rating-stars {
+  color: #d4a017;
+}
+
+footer {
+  background-color: #4a2f1f;
+  color: #f2e9dc;
+}
